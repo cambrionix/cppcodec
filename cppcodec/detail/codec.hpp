@@ -29,8 +29,8 @@
 #include <string>
 #include <vector>
 
-#include "../data/access.hpp"
-#include "../data/raw_result_buffer.hpp"
+#include <cppcodec/data/access.hpp>
+#include <cppcodec/data/raw_result_buffer.hpp>
 
 namespace cppcodec {
 namespace detail {

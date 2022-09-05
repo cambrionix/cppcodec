@@ -31,7 +31,7 @@
 #include <utility> // for std::declval
 #include <vector> // for static_assert() checking that vector will be optimized
 
-#include "../detail/config.hpp" // for CPPCODEC_ALWAYS_INLINE
+#include <cppcodec/detail/config.hpp> // for CPPCODEC_ALWAYS_INLINE
 
 namespace cppcodec {
 namespace data {

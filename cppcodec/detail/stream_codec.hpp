@@ -29,7 +29,7 @@
 #include <stdlib.h> // for abort()
 #include <stdint.h>
 
-#include "../parse_error.hpp"
+#include <cppcodec/parse_error.hpp>
 #include "config.hpp"
 
 namespace cppcodec {

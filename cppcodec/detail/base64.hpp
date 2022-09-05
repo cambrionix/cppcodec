@@ -32,8 +32,8 @@
 #include <stdexcept>
 #include <stdint.h>
 
-#include "../data/access.hpp"
-#include "../parse_error.hpp"
+#include <cppcodec/data/access.hpp>
+#include <cppcodec/parse_error.hpp>
 #include "config.hpp"
 #include "stream_codec.hpp"
 
